@@ -1,0 +1,20 @@
+mkdir server
+cd server
+npm init -y
+npm install express mongoose cors dotenv
+
+create a file .env  inside server
+
+new terminal :
+
+create ract app 
+npx --yes create vite@latest client --template react --no-interactive || nom create vite@latest
+cd client
+npm install axios
+
+client/src/index.css // replace the code with the given 
+client/src/api.js
+client/src/commponents/StudetnsForm.jsx
+client/src/commponents/StudetnsList.jsx
+
+replace app.jsx 
